@@ -33,9 +33,18 @@ details p{margin-top:8px;opacity:.85}
 #join .btn{border-color:var(--bone);color:var(--bone)} #join .btn.solid{background:var(--bone);color:var(--ink)}
 #answer{margin-top:24px;min-height:60px}
 footer{text-align:center;font-size:13px;opacity:.7;padding-block:40px}
+nav{position:sticky;top:0;z-index:5;background:#0C0B0Df2;border-bottom:1px solid #ffffff1f;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;padding:12px 16px;font-size:14px}
+nav a{color:var(--bone);text-decoration:none} nav a:hover,nav a:focus-visible{color:var(--gold)}
+section{scroll-margin-top:48px}
+@media(max-width:600px){nav{gap:2px 14px;font-size:13px}section{scroll-margin-top:76px}}
+.time{display:grid;grid-template-columns:90px 1fr;gap:12px;padding:12px 0;border-top:1px solid #ffffff1f}
+.time b{color:var(--gold);font-weight:500}
+.note{margin-top:20px;opacity:.75;font-size:15px}
 </style>
 </head>
 <body>
+
+<nav aria-label="Sections"><a href="#evening">The evening</a><a href="#games">Games</a><a href="#safety">Safety</a><a href="#rules">Rules</a><a href="#faq">FAQ</a><a href="#join">Join</a></nav>
 
 <header><div class="wrap">
   <svg width="54" height="70" viewBox="0 0 54 70" fill="none" aria-hidden="true">
@@ -56,6 +65,44 @@ footer{text-align:center;font-size:13px;opacity:.7;padding-block:40px}
     <div><h3>Talk</h3><p>Bodies, judgement, consent, society. Open questions, and you can pass on any of them.</p></div>
     <div><h3>Unwind</h3><p>Music, free time and a closing circle. About three and a half hours, up to 15 guests.</p></div>
   </div>
+</div></section>
+
+<section id="evening"><div class="wrap">
+  <h2>The evening, <em>step by step</em></h2>
+  <div class="time"><b>Arrival</b><span>Your own time slot, ID check, phone into a sealed pouch that stays with you.</span></div>
+  <div class="time"><b>Welcome</b><span>House rules in two minutes and meet the safety lead.</span></div>
+  <div class="time"><b>Break the ice</b><span>Alias stories in pairs, then two truths and a lie.</span></div>
+  <div class="time"><b>Play</b><span>Movement games, conversation cards and a creative challenge.</span></div>
+  <div class="time"><b>Pause</b><span>Chai and snacks.</span></div>
+  <div class="time"><b>Talk deeper</b><span>Anonymous questions and a guided circle on appearance and judgement.</span></div>
+  <div class="time"><b>Unwind</b><span>Music, free time and a closing circle.</span></div>
+  <div class="time"><b>Home</b><span>Staggered goodbyes and help with a cab.</span></div>
+  <p class="note">About three and a half hours. Leave whenever you like.</p>
+</div></section>
+
+<section class="alt" id="games"><div class="wrap">
+  <h2>Games we <em>play</em></h2>
+  <div class="grid">
+    <div><h3>Silent line-up</h3><p>Arrange yourselves by a secret rule without saying a word.</p></div>
+    <div><h3>Alter ego walk</h3><p>Enter as the character your alias suggests.</p></div>
+    <div><h3>Move if you agree</h3><p>Hear a statement, pick a corner, then explain only if you want to.</p></div>
+    <div><h3>Paint your label</h3><p>On a plain T-shirt: what people assume about you, and what is true.</p></div>
+    <div><h3>Sculpt the feeling</h3><p>Teams pose a word like confidence; others guess it.</p></div>
+    <div><h3>Question box</h3><p>Ask anything respectful without your name on it.</p></div>
+  </div>
+  <p class="note">No game requires touch, and "pass" is always allowed.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Things we <em>talk about</em></h2>
+  <ol>
+    <li>Who taught us to be ashamed of our bodies?</li>
+    <li>Why does society treat bodies and sex as the same subject?</li>
+    <li>What did school leave out about consent?</li>
+    <li>How has social media changed the way you see yourself?</li>
+    <li>What do people assume about your relationships?</li>
+  </ol>
+  <p class="note">Speak about yourself. Nobody is asked about their sexual history.</p>
 </div></section>
 
 <section id="safety"><div class="wrap">
@@ -81,7 +128,17 @@ footer{text-align:center;font-size:13px;opacity:.7;padding-block:40px}
   </ol>
 </div></section>
 
-<section><div class="wrap">
+<section id="rules"><div class="wrap">
+  <h2>Before you <em>apply</em></h2>
+  <details><summary>House rules</summary><p>Ask before you touch. No photos or recording. No pressure. No harassment or remarks about anyone's body, identity or background. No alcohol or drugs. What is shared in the room stays there. Do not ask for numbers or surnames. Breaking a rule can mean removal without a refund.</p></details>
+  <details><summary>Signal colours</summary><p>Green: happy to chat. Yellow: ask me first. Red: I would rather watch. A colour is about conversation only, never consent to touch.</p></details>
+  <details><summary>Reporting a problem</summary><p>Tell the safety lead or any staff member, use the discreet phrase given at entry, or drop a marked note in the question box. The people involved are never made to discuss it together.</p></details>
+  <details><summary>Refunds</summary><p>Full refund if we cancel or change the date or venue and you cannot come, or if you cancel 72 hours or more before. Half from 24 to 72 hours. None under 24 hours. Leave after hearing the rules and before the first game, and you get it all back.</p></details>
+  <details><summary>Your data</summary><p>We ask for your name, contact details and city to review and admit you. ID is checked at the door, never copied. Application data is deleted within 30 days after the event, except incident records and, if you agreed, your email for future invites. We never sell it. To see or delete it, message us on Instagram.</p></details>
+  <details><summary>What to bring</summary><p>Original government photo ID, comfortable clothes, and your alias. A mask is optional.</p></details>
+</div></section>
+
+<section class="alt" id="faq"><div class="wrap">
   <h2>Questions people <em>ask</em></h2>
   <details><summary>Is anything explicit?</summary><p>No. It is a clothed, non-explicit social evening. It is not a sex club or a performance.</p></details>
   <details><summary>Can I come alone?</summary><p>Yes. The games are built for people who do not know each other.</p></details>
